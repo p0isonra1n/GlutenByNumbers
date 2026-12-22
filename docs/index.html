@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gluten By Numbers — Food Additive &amp; OCR Gluten Checker</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f9f7;
+      --surface: #ffffff;
+      --text: #171d1a;
+      --muted: #434e49;
+      --primary: #1b6b52;
+      --primary-fg: #ffffff;
+      --border: #d0ddd6;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101513;
+        --surface: #171e1b;
+        --text: #e3eae6;
+        --muted: #b8c5be;
+        --primary: #8cd6b9;
+        --primary-fg: #003828;
+        --border: #38443e;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 2.5rem 1rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem;
+    }
+    h1 { color: var(--primary); margin-top: 0; }
+    .subtitle { color: var(--muted); font-size: 1.05rem; margin-bottom: 1.5rem; }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.5rem; }
+    .btn {
+      display: inline-block;
+      margin-top: 1.25rem;
+      padding: 0.7rem 1.25rem;
+      background: var(--primary);
+      color: var(--primary-fg);
+      text-decoration: none;
+      font-weight: 600;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Gluten By Numbers</h1>
+    <p class="subtitle">Offline-first Android app for checking which food additive numbers (INS &amp; E-numbers, 100–1521) contain gluten.</p>
+
+    <ul>
+      <li><strong>Instant Number &amp; Name Lookup:</strong> Search 160+ food additives by INS number, E-number, chemical name, or alias, with filters for High Risk, Check Label, Gluten-Free, Myths Busted, and Saved numbers.</li>
+      <li><strong>100% On-Device OCR Scanner:</strong> Scan physical supermarket ingredient panels or gallery photos with CameraX and bundled ML Kit Text Recognition—no internet required and no images leave your device.</li>
+      <li><strong>Supermarket Label Guide:</strong> Clear guidance aligned with Coeliac Australia / FSANZ Plain English Allergen Labelling (PEAL) and international E-number rules.</li>
+    </ul>
+
+    <a class="btn" href="./privacy-policy.html">Read Privacy Policy</a>
+  </main>
+</body>
+</html>
