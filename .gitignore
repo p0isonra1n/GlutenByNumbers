@@ -10,6 +10,13 @@ captures/
 *.dex
 *.class
 
+# Release signing secrets (NEVER commit)
+keystore.properties
+*.jks
+*.keystore
+*.p12
+play-service-account.json
+
 # Local machine SDK & IDE config
 local.properties
 .idea/
