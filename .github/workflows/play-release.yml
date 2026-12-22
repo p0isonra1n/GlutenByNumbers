@@ -16,12 +16,12 @@ on:
       version_code:
         description: 'Android versionCode (integer, must increase on each upload)'
         required: true
-        default: '1'
+        default: '2'
         type: string
       version_name:
-        description: 'Android versionName (e.g. 1.0.0)'
+        description: 'Android versionName (e.g. 1.0.1)'
         required: true
-        default: '1.0.0'
+        default: '1.0.1'
         type: string
       upload_to_play:
         description: 'Upload signed AAB directly to Google Play (requires first manual release in Play Console)'
